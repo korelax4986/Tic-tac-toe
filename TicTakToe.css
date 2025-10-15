@@ -1,0 +1,176 @@
+body {
+    background: linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.Whole {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100%;
+   flex-direction: column;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.Menu-Title {
+    width: 300px;
+    height: 30px;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 0;
+    border: 2px solid;
+    font-size: xx-large;
+    text-align: center;
+    color: rgba(104, 11, 135, 0.8);
+}
+#Single-player {
+    width: 90%;
+    height: 50px;
+}
+#Multi-player {
+    width: 90%;
+    height: 50px;
+}
+
+.Multi-player {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-direction: column;
+    margin-top: 20px; 
+}
+input {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    font-size: large;
+    text-align: center;
+    border: 4px solid black;
+}
+#register {
+    display: flex;
+    width: 105%;
+    height: 50px;
+    justify-content: center;
+    align-items: center; 
+}
+#play {
+    display: flex;
+    width: 105%;
+    height: 55px;
+    justify-content: center;
+    align-items: center;
+}
+
+#goToMenu, #Restart {
+    height: 30px;
+    font-size: 1em;
+    border-radius: 5px;
+    background-color: rgba(16, 132, 195, 0.9);
+    border: 2px solid black;
+    cursor: pointer;
+    font-style: normal;
+    margin-left: auto;
+    margin: 0 10px 0 0;
+    width: 70px;
+    height: 45px;
+}
+.Title-div, .title-div {
+    /* Visible horizontal layout: title on the left, button on the right */
+    display: flex;
+    justify-content: space-between; /* push elements to the ends */
+    align-items: center;
+    gap: 0;
+    padding: 0; /* space between text and button */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 310px; /* fixed width so spacing is predictable */
+    height: 50px;
+    color: rgb(185, 65, 38);
+}
+#Title {
+    margin: 0;
+    font-size: 27px;
+    color: black;
+    text-decoration: wavy;
+}   
+.Board {
+    height: 100%;
+    padding: 10px;
+    background-color: rgba(102, 120, 250, 0.2);
+    font-family: sans-serif;
+    display: none;
+    flex-direction: column;
+    width: 310px;
+}
+.boardAndAll {
+    border: 12px solid rgba(56, 23, 150, 0.5);
+    background-color: rgb(199, 38, 38);
+    display: none;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+}
+#firstHalf {
+    width: 338px;
+    height: 338px;
+    display: none;
+}
+#chatDiv {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    height: 100px;
+    padding: 0;
+    margin: 0;
+}
+li {
+    text-decoration: none;
+    font-size: large;
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    color: rgba(114, 21, 220, 0.991);
+}
+#message {
+    align-self: flex-end;
+    justify-content: center;
+    display: flex;
+    width: 105%;
+    height: 45px;
+    border-radius: 0;
+    margin-right: auto;
+    padding: 0;
+}
+
+button {
+    color: rgb(0, 0, 0);
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    border: 3px solid black;
+    font-size: x-large;
+    font-style: italic;
+    background-color: rgba(250, 120, 132, 0.9);
+    padding: 0;
+    margin: 0;
+    vertical-align: baseline;
+}
+button:hover {
+    text-decoration: underline;
+    text-decoration-color: purple;
+    cursor: pointer;
+}
+button:active {
+    transform: scale(0.9);
+    transition-timing-function: ease;
+}

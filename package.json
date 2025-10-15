@@ -1,0 +1,16 @@
+{
+  "name": "node-init",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon start"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodeman": "^1.1.2",
+    "socket.io": "^4.8.1"
+  }
+}

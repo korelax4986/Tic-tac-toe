@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <script src="https://cdn.socket.io/socket.io-3.0.0.js"></script>
+    <link rel="stylesheet" href="/Client/TicTacToe.js">
+    <script defer src="/Client/TicTacToe.js"></script>
+</head>
+<body>
+    <div class="Whole">
+        <div class="menu">
+            <h1 class="Menu-Title">TicTacToe</h1>
+            <button id="Single-player">Single Player</button>
+            <button id="Multi-player">Multi Player</button>
+        </div>
+        <div class="Multi-player">
+            <input type="text" maxlength="15" id="nameInput" placeholder="Your Name">
+            <button id="play">Play</button>
+        </div>
+        <div class="boardAndAll">
+        <div class="Board">
+            <div class="Title-div">
+                    <h1 id="Title">Single Player</h1>
+                    <button id="goToMenu">Restart</button>
+            </div>
+            <div>
+                <div>
+                    <button class="buttons" id="btn1" type="button">&#160;</button>
+                    <button class="buttons" id="btn2" type="button">&#160;</button>
+                    <button class="buttons" id="btn3" type="button">&#160;</button>
+                </div>
+                <div>
+                    <button class="buttons" id="btn4" type="button">&#160;</button>
+                    <button class="buttons" id="btn5" type="button">&#160;</button>
+                    <button class="buttons" id="btn6" type="button">&#160;</button>
+                </div>
+                <div>
+                    <button class="buttons" id="btn7" type="button">&#160;</button>
+                    <button class="buttons" id="btn8" type="button">&#160;</button>
+                    <button class="buttons" id="btn9" type="button">&#160;</button>
+                </div> 
+            </div>
+        </div>
+        </div>  
+    </div>
+</body>
+</html>
